@@ -1,0 +1,121 @@
+*{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.triple{
+    clear: left;
+    border: 2px solid black;
+    width: 90%;
+    
+}
+
+.triple div{
+    border-top: 2px solid black;
+    float: left;
+    margin-left: 7.5%;
+    text-align: center;
+    font-size: medium;
+}
+.triple h2{
+    text-align: center;
+
+}
+.cuadruple{
+    clear: left;
+    margin-top: 2%;
+    width: 90%;
+    border: 2px solid black;
+    height: 100;
+}
+.cuadruple div{
+    float: left;
+    margin-left: 5%;
+    text-align: center;
+    font-size: large;
+    width: 20%;
+}
+.cuadruple h2{
+    text-align: center;
+}
+
+.simple{
+    clear: left;
+    margin-top: 3%;
+    background-color: rgb(185, 185, 185);
+}
+
+body{
+    background-color: rgb(185, 185, 185);
+    clear: left;    
+}
+header{
+    background-color: rgb(1, 73, 1);
+    clear: left;
+    padding: 0.8%;
+}
+header h1{
+    text-align: center;
+    color: white;
+}
+
+footer{
+    background-color: rgb(1, 73, 1);
+    clear: left;
+    padding: 0.7%;   
+}
+footer p{
+    text-align: center;
+    color: white;
+}
+
+main{
+    clear:left;
+}
+
+a{
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+nav{
+    margin-top: 20px;
+    text-align: center;
+}
+ul{
+    height: 2vh;
+    text-align: center;
+    margin-left: 38%;
+    width: 20%;
+}
+li{
+    text-align: center;
+    height: 0.1vh;
+    float: left;
+    padding: 6%;
+    list-style: none;
+}
+
+section{
+    float: left;
+    margin: 3%;
+    background-color: white;
+    border-radius: 5px;
+}
+
+img{
+    width: 75%;
+    border-radius: 5px;
+}
+
+button{
+    top: 50%;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+}
+
+p{
+    text-align: justify;
+}
+
+
+
